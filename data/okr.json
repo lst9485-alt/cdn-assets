@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T06:00:55.539266+09:00",
+  "updated": "2026-11-29T06:00:56.828356+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 300",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1609,
-    "done": 1518,
-    "overdue": 8,
+    "total": 1614,
+    "done": 1521,
+    "overdue": 11,
     "pending": [
       {
         "title": "전자책 작성",
@@ -56,49 +56,29 @@
         "overdue": true
       },
       {
-        "title": "세무사계약서 확인",
-        "date": "2026-11-07T15:30:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "ppt~40p",
-        "date": "2026-11-27T17:30:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "P1~P3/목실감",
-        "date": "2026-11-28T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
         "title": "게시글",
         "date": "2026-11-28T09:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "홍대&더현대",
         "date": "2026-11-28T12:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-11-28T14:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "PPT완료",
         "date": "2026-11-28T15:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "촬영&편집&업로드",
         "date": "2026-11-28T17:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
-        "title": "ppt70p",
+        "title": "ppt~40p",
         "date": "2026-11-28T19:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "P1~P3/목실감",
@@ -106,7 +86,12 @@
         "overdue": false
       },
       {
-        "title": "ppt 초안완료",
+        "title": "스레드",
+        "date": "2026-11-29T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "ppt70p",
         "date": "2026-11-29T10:00:00.000+09:00",
         "overdue": false
       },
@@ -117,7 +102,7 @@
       },
       {
         "title": "강의",
-        "date": "2026-11-29T18:45:00.000+09:00",
+        "date": "2026-11-29T15:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -156,6 +141,11 @@
         "overdue": false
       },
       {
+        "title": "강의복습",
+        "date": "2026-11-30T12:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "1시 비뇨기 진료",
         "date": "2026-11-30T13:00:00.000+09:00",
         "overdue": false
@@ -163,6 +153,11 @@
       {
         "title": "원씽복기",
         "date": "2026-11-30T14:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "ppt 초안완료",
+        "date": "2026-11-30T15:00:00.000+09:00",
         "overdue": false
       },
       {
@@ -446,6 +441,21 @@
         "overdue": false
       },
       {
+        "title": "촬영&편집&업로드",
+        "date": "2026-12-12",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-12T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-12T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "고딩친구들 모임준비",
         "date": "2026-12-21",
         "overdue": false
@@ -489,14 +499,14 @@
         "done": false
       },
       {
-        "title": "게시글",
-        "time": "09:00",
+        "title": "스레드",
+        "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "홍대&더현대",
-        "time": "12:00",
+        "title": "ppt70p",
+        "time": "10:00",
         "allDay": false,
         "done": false
       },
@@ -507,20 +517,8 @@
         "done": false
       },
       {
-        "title": "PPT완료",
+        "title": "강의",
         "time": "15:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "촬영&편집&업로드",
-        "time": "17:00",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "ppt70p",
-        "time": "19:00",
         "allDay": false,
         "done": false
       }
@@ -555,11 +553,6 @@
       "rate": "61%",
       "days": [
         {
-          "date": "2026-11-22",
-          "done": 4,
-          "total": 4
-        },
-        {
           "date": "2026-11-23",
           "done": 4,
           "total": 4
@@ -581,11 +574,16 @@
         },
         {
           "date": "2026-11-27",
-          "done": 0,
+          "done": 3,
           "total": 4
         },
         {
           "date": "2026-11-28",
+          "done": 1,
+          "total": 4
+        },
+        {
+          "date": "2026-11-29",
           "done": 0,
           "total": 4
         }
