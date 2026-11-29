@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:00:56.828356+09:00",
+  "updated": "2026-11-30T06:00:16.877297+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 300",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1614,
-    "done": 1521,
-    "overdue": 11,
+    "total": 1630,
+    "done": 1524,
+    "overdue": 13,
     "pending": [
       {
         "title": "전자책 작성",
@@ -81,29 +81,14 @@
         "overdue": true
       },
       {
-        "title": "P1~P3/목실감",
-        "date": "2026-11-29T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "스레드",
-        "date": "2026-11-29T09:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "ppt70p",
-        "date": "2026-11-29T10:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-11-29T14:00:00.000+09:00",
-        "overdue": false
-      },
-      {
         "title": "강의",
-        "date": "2026-11-29T15:30:00.000+09:00",
-        "overdue": false
+        "date": "2026-11-29T09:00:00.000+09:00",
+        "overdue": true
+      },
+      {
+        "title": "ppt40p",
+        "date": "2026-11-29T14:00:00.000+09:00",
+        "overdue": true
       },
       {
         "title": "이렇게산다(성장일지), 메모",
@@ -126,23 +111,23 @@
         "overdue": false
       },
       {
+        "title": "강의복습",
+        "date": "2026-11-30T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "현금영수증&세금계산서 발행",
         "date": "2026-11-30T10:00:00.000+09:00",
         "overdue": false
       },
       {
-        "title": "숏폼 업로드",
-        "date": "2026-11-30T10:00:00.000+09:00",
+        "title": "특강자료",
+        "date": "2026-11-30T10:45:00.000+09:00",
         "overdue": false
       },
       {
         "title": "주간복기",
         "date": "2026-11-30T11:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "강의복습",
-        "date": "2026-11-30T12:00:00.000+09:00",
         "overdue": false
       },
       {
@@ -156,13 +141,18 @@
         "overdue": false
       },
       {
-        "title": "ppt 초안완료",
-        "date": "2026-11-30T15:00:00.000+09:00",
+        "title": "강의복습",
+        "date": "2026-11-30T14:30:00.000+09:00",
         "overdue": false
       },
       {
-        "title": "주제선정&썸네일&제목",
-        "date": "2026-12-01",
+        "title": "숏폼 업로드",
+        "date": "2026-11-30T15:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "특강 ~70P",
+        "date": "2026-11-30T16:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -176,18 +166,28 @@
         "overdue": false
       },
       {
+        "title": "특강ppt",
+        "date": "2026-12-01T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-01T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "월간 복기 okr점검(+키플링)",
         "date": "2026-12-01T10:00:00.000+09:00",
         "overdue": false
       },
       {
-        "title": "원씽복기",
-        "date": "2026-12-01T14:00:00.000+09:00",
+        "title": "ppt 초안완료",
+        "date": "2026-12-01T13:00:00.000+09:00",
         "overdue": false
       },
       {
-        "title": "자료수집&도입부",
-        "date": "2026-12-02",
+        "title": "원씽복기",
+        "date": "2026-12-01T14:00:00.000+09:00",
         "overdue": false
       },
       {
@@ -201,6 +201,11 @@
         "overdue": false
       },
       {
+        "title": "특강 ppt수정",
+        "date": "2026-12-02T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "PT",
         "date": "2026-12-02T13:00:00.000+09:00",
         "overdue": false
@@ -211,8 +216,18 @@
         "overdue": false
       },
       {
-        "title": "원고완성",
-        "date": "2026-12-03",
+        "title": "자료수집&도입부",
+        "date": "2026-12-02T14:15:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원고",
+        "date": "2026-12-02T15:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "특강연습",
+        "date": "2026-12-02T17:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -231,6 +246,16 @@
         "overdue": false
       },
       {
+        "title": "원고완성",
+        "date": "2026-12-03T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-03T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "콘텐츠 관리시트",
         "date": "2026-12-03T12:00:00.000+09:00",
         "overdue": false
@@ -246,8 +271,8 @@
         "overdue": false
       },
       {
-        "title": "PPT완료",
-        "date": "2026-12-04",
+        "title": "특강연습",
+        "date": "2026-12-03T17:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -261,8 +286,18 @@
         "overdue": false
       },
       {
+        "title": "특강연습",
+        "date": "2026-12-04T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "원씽복기",
         "date": "2026-12-04T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "PPT완료",
+        "date": "2026-12-04T14:00:00.000+09:00",
         "overdue": false
       },
       {
@@ -273,6 +308,11 @@
       {
         "title": "P1~P3/목실감",
         "date": "2026-12-05T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-05T10:00:00.000+09:00",
         "overdue": false
       },
       {
@@ -316,11 +356,6 @@
         "overdue": false
       },
       {
-        "title": "숏폼 업로드",
-        "date": "2026-12-07T10:00:00.000+09:00",
-        "overdue": false
-      },
-      {
         "title": "주간복기",
         "date": "2026-12-07T11:00:00.000+09:00",
         "overdue": false
@@ -336,6 +371,11 @@
         "overdue": false
       },
       {
+        "title": "숏폼 업로드",
+        "date": "2026-12-07T15:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "주제선정&썸네일&제목",
         "date": "2026-12-08",
         "overdue": false
@@ -348,6 +388,11 @@
       {
         "title": "체크남&링크, db기입",
         "date": "2026-12-08T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-08T10:00:00.000+09:00",
         "overdue": false
       },
       {
@@ -406,6 +451,11 @@
         "overdue": false
       },
       {
+        "title": "쓰레드",
+        "date": "2026-12-10T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "콘텐츠 관리시트",
         "date": "2026-12-10T12:00:00.000+09:00",
         "overdue": false
@@ -451,8 +501,23 @@
         "overdue": false
       },
       {
+        "title": "쓰레드",
+        "date": "2026-12-12T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "원씽복기",
         "date": "2026-12-12T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-13T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-13T13:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -493,20 +558,56 @@
     ],
     "schedule": [
       {
+        "title": "이렇게산다(성장일지), 메모",
+        "time": "",
+        "allDay": true,
+        "done": false
+      },
+      {
         "title": "P1~P3/목실감",
         "time": "08:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "스레드",
+        "title": "마케팅업체 주정산",
+        "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "강의복습",
         "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "ppt70p",
+        "title": "현금영수증&세금계산서 발행",
         "time": "10:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "특강자료",
+        "time": "10:45",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "주간복기",
+        "time": "11:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "1시 비뇨기 진료",
+        "time": "13:00",
         "allDay": false,
         "done": false
       },
@@ -517,8 +618,20 @@
         "done": false
       },
       {
-        "title": "강의",
+        "title": "강의복습",
+        "time": "14:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "숏폼 업로드",
         "time": "15:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "특강 ~70P",
+        "time": "16:30",
         "allDay": false,
         "done": false
       }
@@ -549,14 +662,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 17,
-      "rate": "61%",
+      "done": 15,
+      "rate": "54%",
       "days": [
-        {
-          "date": "2026-11-23",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-11-24",
           "done": 4,
@@ -579,11 +687,16 @@
         },
         {
           "date": "2026-11-28",
-          "done": 1,
+          "done": 3,
           "total": 4
         },
         {
           "date": "2026-11-29",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "date": "2026-11-30",
           "done": 0,
           "total": 4
         }
