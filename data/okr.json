@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:00:16.877297+09:00",
+  "updated": "2026-12-01T06:00:54.906021+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 300",
@@ -10,8 +10,8 @@
     {
       "title": "11월 : 특강 / 상담300+특강500",
       "target": 800,
-      "current": 338,
-      "rate": "🟡 42%"
+      "current": 403,
+      "rate": "🟡 50%"
     },
     {
       "title": "10월 : 특강 / 상담400+특강700",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1630,
-    "done": 1524,
-    "overdue": 13,
+    "total": 1637,
+    "done": 1540,
+    "overdue": 8,
     "pending": [
       {
         "title": "전자책 작성",
@@ -56,104 +56,14 @@
         "overdue": true
       },
       {
-        "title": "게시글",
-        "date": "2026-11-28T09:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "홍대&더현대",
-        "date": "2026-11-28T12:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "PPT완료",
-        "date": "2026-11-28T15:30:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "촬영&편집&업로드",
-        "date": "2026-11-28T17:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "ppt~40p",
-        "date": "2026-11-28T19:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "강의",
-        "date": "2026-11-29T09:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "ppt40p",
-        "date": "2026-11-29T14:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "이렇게산다(성장일지), 메모",
-        "date": "2026-11-30",
-        "overdue": false
-      },
-      {
-        "title": "P1~P3/목실감",
-        "date": "2026-11-30T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "마케팅업체 주정산",
-        "date": "2026-11-30T09:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "체크남&링크, db기입",
-        "date": "2026-11-30T09:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "강의복습",
-        "date": "2026-11-30T09:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "현금영수증&세금계산서 발행",
-        "date": "2026-11-30T10:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "특강자료",
-        "date": "2026-11-30T10:45:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "주간복기",
-        "date": "2026-11-30T11:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "1시 비뇨기 진료",
-        "date": "2026-11-30T13:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-11-30T14:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "강의복습",
-        "date": "2026-11-30T14:30:00.000+09:00",
-        "overdue": false
-      },
-      {
         "title": "숏폼 업로드",
         "date": "2026-11-30T15:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
-        "title": "특강 ~70P",
+        "title": "특강 ~60P(부동산절반이상)",
         "date": "2026-11-30T16:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "P1~P3/목실감",
@@ -521,6 +431,51 @@
         "overdue": false
       },
       {
+        "title": "이렇게산다(성장일지), 메모",
+        "date": "2026-12-14",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-14T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "마케팅업체 주정산",
+        "date": "2026-12-14T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "date": "2026-12-14T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "현금영수증&세금계산서 발행",
+        "date": "2026-12-14T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "주간복기",
+        "date": "2026-12-14T11:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "PT",
+        "date": "2026-12-14T13:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-14T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "숏폼 업로드",
+        "date": "2026-12-14T15:00:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "고딩친구들 모임준비",
         "date": "2026-12-21",
         "overdue": false
@@ -558,20 +513,8 @@
     ],
     "schedule": [
       {
-        "title": "이렇게산다(성장일지), 메모",
-        "time": "",
-        "allDay": true,
-        "done": false
-      },
-      {
         "title": "P1~P3/목실감",
         "time": "08:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "마케팅업체 주정산",
-        "time": "09:00",
         "allDay": false,
         "done": false
       },
@@ -582,31 +525,25 @@
         "done": false
       },
       {
-        "title": "강의복습",
+        "title": "특강ppt",
         "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "현금영수증&세금계산서 발행",
+        "title": "쓰레드",
         "time": "10:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "특강자료",
-        "time": "10:45",
+        "title": "월간 복기 okr점검(+키플링)",
+        "time": "10:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "주간복기",
-        "time": "11:00",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "1시 비뇨기 진료",
+        "title": "ppt 초안완료",
         "time": "13:00",
         "allDay": false,
         "done": false
@@ -614,24 +551,6 @@
       {
         "title": "원씽복기",
         "time": "14:00",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "강의복습",
-        "time": "14:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "숏폼 업로드",
-        "time": "15:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "특강 ~70P",
-        "time": "16:30",
         "allDay": false,
         "done": false
       }
@@ -666,11 +585,6 @@
       "rate": "54%",
       "days": [
         {
-          "date": "2026-11-24",
-          "done": 4,
-          "total": 4
-        },
-        {
           "date": "2026-11-25",
           "done": 3,
           "total": 4
@@ -692,11 +606,16 @@
         },
         {
           "date": "2026-11-29",
-          "done": 0,
+          "done": 3,
           "total": 4
         },
         {
           "date": "2026-11-30",
+          "done": 1,
+          "total": 4
+        },
+        {
+          "date": "2026-12-01",
           "done": 0,
           "total": 4
         }
@@ -704,26 +623,10 @@
     }
   },
   "sales": {
-    "month": "2026-11",
-    "month_label": "11월",
-    "total_amount": 195,
-    "total_count": 4,
-    "weekly": [
-      {
-        "week": "1주차",
-        "count": 1,
-        "amount": 45
-      },
-      {
-        "week": "2주차",
-        "count": 1,
-        "amount": 50
-      },
-      {
-        "week": "4주차",
-        "count": 2,
-        "amount": 100
-      }
-    ]
+    "month": "2026-12",
+    "month_label": "12월",
+    "total_amount": 0,
+    "total_count": 0,
+    "weekly": []
   }
 }
