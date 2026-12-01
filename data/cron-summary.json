@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T06:01:07.248813+09:00",
+  "updated": "2026-12-02T06:01:15.594713+09:00",
   "summary": {
-    "정상": 79,
+    "정상": 81,
     "정리 필요": 0,
     "꺼짐": 2
   },
@@ -1040,6 +1040,34 @@
       "time": "12,18:0",
       "status": "정상",
       "script": "pt-review-daily.sh",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "mckinsey-daily",
+      "title": "mckinsey-daily",
+      "room": "확인 필요",
+      "description": "맥킨지 매일 생각 연습 — 책 목차 한 단원을 퀴즈형·연습형(무작위)으로 → 마케팅 방 공부 칸",
+      "cron": "0 15 * * *",
+      "day": "매일",
+      "time": "15:00",
+      "status": "정상",
+      "script": "mckinsey-daily.sh",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "live-this-way",
+      "title": "live-this-way",
+      "room": "확인 필요",
+      "description": "이렇게 산다 매일 한 줄 — 옛 모음 노트 투자·마인드 메모 하나 무작위 → 투자 방",
+      "cron": "0 10 * * *",
+      "day": "매일",
+      "time": "10:00",
+      "status": "정상",
+      "script": "live-this-way.sh",
       "registered": true,
       "scriptExists": true,
       "enabled": true

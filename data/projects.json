@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T06:00:39.347113+09:00",
+  "updated": "2026-12-02T06:00:52.211836+09:00",
   "projects": [
     {
       "name": "261205 특강 (기획)",
       "type": "file",
       "app": null,
-      "modified": "2026-11-30",
+      "modified": "2026-12-01",
       "status": null,
       "next": null
     },
@@ -13,7 +13,7 @@
       "name": "비즈니스PT 프로",
       "type": "folder",
       "app": null,
-      "modified": "2026-11-29",
+      "modified": "2026-12-01",
       "status": null,
       "next": null
     },
