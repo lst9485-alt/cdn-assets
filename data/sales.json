@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:00:30.343365+09:00",
+  "updated": "2026-12-03T12:42:45.293106+09:00",
   "summary": {
     "current_month": 0,
     "current_month_label": "2026-12",
@@ -111,11 +111,6 @@
     }
   ],
   "weekly": [
-    {
-      "week_start": "2026-06-01",
-      "revenue": 1200000,
-      "customers": 3
-    },
     {
       "week_start": "2026-06-08",
       "revenue": 400000,
@@ -238,6 +233,11 @@
     },
     {
       "week_start": "2026-11-24",
+      "revenue": 780000,
+      "customers": 0
+    },
+    {
+      "week_start": "2026-12-01",
       "revenue": 0,
       "customers": 0
     }
@@ -785,6 +785,11 @@
     },
     {
       "week_start": "2026-11-24",
+      "revenue": 780000,
+      "customers": 0
+    },
+    {
+      "week_start": "2026-12-01",
       "revenue": 0,
       "customers": 0
     }
