@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T06:00:54.154321+09:00",
+  "updated": "2026-12-04T06:01:00.272885+09:00",
   "summary": {
-    "정상": 81,
+    "정상": 83,
     "정리 필요": 0,
     "꺼짐": 2
   },
@@ -824,7 +824,7 @@
       "name": "applyhome-watch",
       "title": "applyhome-watch",
       "room": "확인 필요",
-      "description": "줍줍 알림 — 청약홈 무순위·정식 청약 + LH 잔여세대 중 차익 1억 이상(실거래 시세·청약 블로그 안전마진·뉴스)인 단지, 자격은 맨 위 [요건] 줄 (투자 방)",
+      "description": "줍줍 알림 — 청약홈 무순위·정식 청약 + LH 잔여세대 중 차익 1억 이상(실거래 시세·청약 블로그 안전마진·뉴스)인 단지, 자격은 맨 위 [요건] 줄 (투자 방 청약 칸)",
       "cron": "0 9,18 * * *",
       "day": "매일",
       "time": "9,18:0",
@@ -1062,12 +1062,26 @@
       "name": "live-this-way",
       "title": "live-this-way",
       "room": "확인 필요",
-      "description": "이렇게 산다 매일 한 줄 — 옛 모음 노트 투자·마인드 메모 하나 무작위 → 투자 방",
+      "description": "이렇게 산다 매일 한 줄 — 옛 모음 노트 투자·마인드 메모 하나 무작위 → 투자 방 공부 칸",
       "cron": "0 10 * * *",
       "day": "매일",
       "time": "10:00",
       "status": "정상",
       "script": "live-this-way.sh",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "growth-log",
+      "title": "growth-log",
+      "room": "확인 필요",
+      "description": "성장일지 매일 한 줄 — 옛 성장일지 노트 투자·마인드·사업 메모 하나 무작위 → 투자 방 공부 칸",
+      "cron": "0 15 * * *",
+      "day": "매일",
+      "time": "15:00",
+      "status": "정상",
+      "script": "growth-log.sh",
       "registered": true,
       "scriptExists": true,
       "enabled": true
@@ -1222,6 +1236,20 @@
       "time": "*:*/10",
       "status": "정상",
       "script": "python-guard.sh",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "tg-migrate-watch",
+      "title": "tg-migrate-watch",
+      "room": "확인 필요",
+      "description": "텔레그램 방 번호가 바뀌면(슈퍼그룹 전환) 옛 번호 쓰는 곳을 다 새 번호로 고치고 HQ 방에 알림",
+      "cron": "*/10 * * * *",
+      "day": "매일",
+      "time": "*:*/10",
+      "status": "정상",
+      "script": "tg-migrate-watch.sh",
       "registered": true,
       "scriptExists": true,
       "enabled": true
