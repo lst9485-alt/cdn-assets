@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:01:04.577691+09:00",
+  "updated": "2026-12-06T06:00:33.495318+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 300",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1673,
-    "done": 1568,
-    "overdue": 11,
+    "total": 1677,
+    "done": 1571,
+    "overdue": 14,
     "pending": [
       {
         "title": "전자책 작성",
@@ -66,49 +66,34 @@
         "overdue": true
       },
       {
-        "title": "특강연습",
-        "date": "2026-12-04T13:00:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "특강프린트",
-        "date": "2026-12-04T16:30:00.000+09:00",
-        "overdue": true
-      },
-      {
         "title": "특강세팅",
         "date": "2026-12-04T19:15:00.000+09:00",
         "overdue": true
       },
       {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-05T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
         "title": "쓰레드",
         "date": "2026-12-05T10:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원씽복기",
         "date": "2026-12-05T13:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "썸제",
         "date": "2026-12-05T15:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원고",
         "date": "2026-12-05T15:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "자료수집&도입부",
         "date": "2026-12-05T15:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "P1~P3/목실감",
@@ -516,6 +501,26 @@
         "overdue": false
       },
       {
+        "title": "촬영&편집&업로드",
+        "date": "2026-12-19",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-19T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-19T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-19T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "고딩친구들 모임준비",
         "date": "2026-12-21",
         "overdue": false
@@ -559,32 +564,26 @@
         "done": false
       },
       {
-        "title": "쓰레드",
-        "time": "10:00",
+        "title": "PPT완료",
+        "time": "08:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "홍대",
+        "time": "11:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "촬영&편집&업로드",
+        "time": "13:00",
         "allDay": false,
         "done": false
       },
       {
         "title": "원씽복기",
         "time": "13:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "썸제",
-        "time": "15:00",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "원고",
-        "time": "15:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "자료수집&도입부",
-        "time": "15:30",
         "allDay": false,
         "done": false
       }
@@ -615,14 +614,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 16,
-      "rate": "57%",
+      "done": 18,
+      "rate": "64%",
       "days": [
-        {
-          "date": "2026-11-29",
-          "done": 3,
-          "total": 4
-        },
         {
           "date": "2026-11-30",
           "done": 3,
@@ -645,11 +639,16 @@
         },
         {
           "date": "2026-12-04",
-          "done": 0,
+          "done": 4,
           "total": 4
         },
         {
           "date": "2026-12-05",
+          "done": 1,
+          "total": 4
+        },
+        {
+          "date": "2026-12-06",
           "done": 0,
           "total": 4
         }
