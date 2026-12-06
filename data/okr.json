@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:00:33.495318+09:00",
+  "updated": "2026-12-07T06:00:41.371225+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 300",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1677,
-    "done": 1571,
-    "overdue": 14,
+    "total": 1678,
+    "done": 1578,
+    "overdue": 11,
     "pending": [
       {
         "title": "전자책 작성",
@@ -56,69 +56,29 @@
         "overdue": true
       },
       {
-        "title": "주간계획 수정",
-        "date": "2026-12-03T08:30:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "특강수정",
-        "date": "2026-12-04T10:30:00.000+09:00",
-        "overdue": true
-      },
-      {
         "title": "특강세팅",
         "date": "2026-12-04T19:15:00.000+09:00",
         "overdue": true
       },
       {
-        "title": "쓰레드",
-        "date": "2026-12-05T10:00:00.000+09:00",
-        "overdue": true
-      },
-      {
         "title": "원씽복기",
-        "date": "2026-12-05T13:30:00.000+09:00",
-        "overdue": true
-      },
-      {
-        "title": "썸제",
-        "date": "2026-12-05T15:00:00.000+09:00",
+        "date": "2026-12-06T13:30:00.000+09:00",
         "overdue": true
       },
       {
         "title": "원고",
-        "date": "2026-12-05T15:30:00.000+09:00",
+        "date": "2026-12-06T14:00:00.000+09:00",
         "overdue": true
       },
       {
-        "title": "자료수집&도입부",
-        "date": "2026-12-05T15:30:00.000+09:00",
+        "title": "ppt",
+        "date": "2026-12-06T15:00:00.000+09:00",
         "overdue": true
-      },
-      {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-06T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "PPT완료",
-        "date": "2026-12-06T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "홍대",
-        "date": "2026-12-06T11:00:00.000+09:00",
-        "overdue": false
       },
       {
         "title": "촬영&편집&업로드",
-        "date": "2026-12-06T13:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-12-06T13:30:00.000+09:00",
-        "overdue": false
+        "date": "2026-12-06T16:30:00.000+09:00",
+        "overdue": true
       },
       {
         "title": "이렇게산다(성장일지), 메모",
@@ -521,6 +481,16 @@
         "overdue": false
       },
       {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-20T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-20T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "고딩친구들 모임준비",
         "date": "2026-12-21",
         "overdue": false
@@ -558,25 +528,43 @@
     ],
     "schedule": [
       {
+        "title": "이렇게산다(성장일지), 메모",
+        "time": "",
+        "allDay": true,
+        "done": false
+      },
+      {
         "title": "P1~P3/목실감",
         "time": "08:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "PPT완료",
-        "time": "08:30",
+        "title": "마케팅업체 주정산",
+        "time": "09:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "홍대",
+        "title": "체크남&링크, db기입",
+        "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "현금영수증&세금계산서 발행",
+        "time": "10:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "주간복기",
         "time": "11:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "촬영&편집&업로드",
+        "title": "PT",
         "time": "13:00",
         "allDay": false,
         "done": false
@@ -584,6 +572,12 @@
       {
         "title": "원씽복기",
         "time": "13:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "숏폼 업로드",
+        "time": "15:00",
         "allDay": false,
         "done": false
       }
@@ -614,14 +608,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 18,
-      "rate": "64%",
+      "done": 19,
+      "rate": "68%",
       "days": [
-        {
-          "date": "2026-11-30",
-          "done": 3,
-          "total": 4
-        },
         {
           "date": "2026-12-01",
           "done": 4,
@@ -644,11 +633,16 @@
         },
         {
           "date": "2026-12-05",
-          "done": 1,
+          "done": 4,
           "total": 4
         },
         {
           "date": "2026-12-06",
+          "done": 1,
+          "total": 4
+        },
+        {
+          "date": "2026-12-07",
           "done": 0,
           "total": 4
         }

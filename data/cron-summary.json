@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06T06:00:48.253764+09:00",
+  "updated": "2026-12-07T06:00:57.572137+09:00",
   "summary": {
-    "정상": 83,
+    "정상": 82,
     "정리 필요": 0,
-    "꺼짐": 2
+    "꺼짐": 3
   },
   "important": [
     {
@@ -278,15 +278,15 @@
       "name": "task-due-alert",
       "title": "할 일 끝날 시간 알림",
       "room": "확인 필요",
-      "description": "할 일 끝날 시간 알림 — 노션 할 일이 끝나는 시간(없으면 시작 시간)까지 완료 안 됐으면 텔레그램 할 일 방으로 한 번. ✅ 누르면 노션 완료",
+      "description": "할 일 끝날 시간 알림 — 노션 할 일이 끝나는 시간(없으면 시작 시간)까지 완료 안 됐으면 텔레그램 할 일 방으로 한 번. ✅ 누르면 노션 완료 (2026-12-06 끔: 사용자 \"아침 9시에 오는거만 있으면돼\")",
       "cron": "* * * * *",
       "day": "매일",
       "time": "매분",
-      "status": "정상",
+      "status": "꺼짐",
       "script": "task-due-alert.py",
       "registered": true,
       "scriptExists": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "consult-chat-daily",

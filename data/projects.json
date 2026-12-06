@@ -1,19 +1,27 @@
 {
-  "updated": "2026-12-06T06:00:24.414061+09:00",
+  "updated": "2026-12-07T06:00:30.873382+09:00",
   "projects": [
-    {
-      "name": "261206 “결혼자금 반토막... 저 어떡하죠？” 지금은 이렇게 하세요",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-05",
-      "status": null,
-      "next": null
-    },
     {
       "name": "261205 특강 (기획)",
       "type": "file",
       "app": null,
-      "modified": "2026-12-05",
+      "modified": "2026-12-07",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "261213 원고",
+      "type": "file",
+      "app": null,
+      "modified": "2026-12-06",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "261220 원고",
+      "type": "file",
+      "app": null,
+      "modified": "2026-12-06",
       "status": null,
       "next": null
     },
@@ -22,14 +30,6 @@
       "type": "folder",
       "app": null,
       "modified": "2026-12-01",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "261213 원고",
-      "type": "file",
-      "app": null,
-      "modified": "2026-11-28",
       "status": null,
       "next": null
     },
