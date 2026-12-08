@@ -1,27 +1,19 @@
 {
-  "updated": "2026-12-08T06:00:22.759212+09:00",
+  "updated": "2026-12-09T06:00:18.118279+09:00",
   "projects": [
     {
       "name": "비즈니스PT 프로",
       "type": "folder",
       "app": null,
-      "modified": "2026-12-07",
+      "modified": "2026-12-09",
       "status": null,
       "next": null
     },
     {
-      "name": "261205 특강 (기획)",
+      "name": "261213 현금 3억으로 지금 살 수 있는 수도권 아파트 10곳 (+단지리스트 제공)",
       "type": "file",
       "app": null,
-      "modified": "2026-12-07",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "261213 원고",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-06",
+      "modified": "2026-12-08",
       "status": null,
       "next": null
     },
