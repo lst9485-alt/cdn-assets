@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10T06:00:36.836314+09:00",
+  "updated": "2026-12-10T12:46:48.631705+09:00",
   "summary": {
     "current_month": 0,
     "current_month_label": "2026-12",
-    "last_month": 2450000,
+    "last_month": 1950000,
     "last_month_label": "2026-11",
     "change_pct": "-100.0%",
-    "total_customers": 178
+    "total_customers": 177
   },
   "monthly": [
     {
@@ -106,16 +106,11 @@
     },
     {
       "month": "2026-11",
-      "revenue": 2450000,
-      "customers": 5
+      "revenue": 1950000,
+      "customers": 4
     }
   ],
   "weekly": [
-    {
-      "week_start": "2026-06-08",
-      "revenue": 400000,
-      "customers": 1
-    },
     {
       "week_start": "2026-06-16",
       "revenue": 1200000,
@@ -238,6 +233,11 @@
     },
     {
       "week_start": "2026-12-01",
+      "revenue": 130000,
+      "customers": 0
+    },
+    {
+      "week_start": "2026-12-08",
       "revenue": 0,
       "customers": 0
     }
@@ -790,6 +790,11 @@
     },
     {
       "week_start": "2026-12-01",
+      "revenue": 130000,
+      "customers": 0
+    },
+    {
+      "week_start": "2026-12-08",
       "revenue": 0,
       "customers": 0
     }
@@ -802,8 +807,8 @@
     },
     {
       "utm": "yt_home",
-      "count": 25,
-      "revenue": 10850000
+      "count": 24,
+      "revenue": 10350000
     },
     {
       "utm": "yt_094",
@@ -874,21 +879,21 @@
   "by_purpose": [
     {
       "purpose": "내집마련",
-      "count": 160,
-      "revenue": 56000000,
-      "ratio": "57.2%"
+      "count": 159,
+      "revenue": 55500000,
+      "ratio": "57.5%"
     },
     {
       "purpose": "투자",
-      "count": 102,
-      "revenue": 33950000,
+      "count": 101,
+      "revenue": 33450000,
       "ratio": "34.7%"
     },
     {
       "purpose": "기타",
-      "count": 26,
-      "revenue": 8000000,
-      "ratio": "8.2%"
+      "count": 25,
+      "revenue": 7500000,
+      "ratio": "7.8%"
     }
   ],
   "by_region": [
@@ -944,7 +949,7 @@
     },
     {
       "month": "2026-11",
-      "count": 2
+      "count": 3
     }
   ]
 }
