@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10T12:46:48.631705+09:00",
+  "updated": "2026-12-11T06:00:34.660368+09:00",
   "summary": {
-    "current_month": 0,
+    "current_month": 500000,
     "current_month_label": "2026-12",
     "last_month": 1950000,
     "last_month_label": "2026-11",
-    "change_pct": "-100.0%",
-    "total_customers": 177
+    "change_pct": "-74.4%",
+    "total_customers": 178
   },
   "monthly": [
     {
@@ -108,6 +108,11 @@
       "month": "2026-11",
       "revenue": 1950000,
       "customers": 4
+    },
+    {
+      "month": "2026-12",
+      "revenue": 500000,
+      "customers": 1
     }
   ],
   "weekly": [
@@ -802,8 +807,8 @@
   "by_utm": [
     {
       "utm": "(직접)",
-      "count": 111,
-      "revenue": 31600000
+      "count": 112,
+      "revenue": 32100000
     },
     {
       "utm": "yt_home",
@@ -879,21 +884,21 @@
   "by_purpose": [
     {
       "purpose": "내집마련",
-      "count": 159,
-      "revenue": 55500000,
+      "count": 160,
+      "revenue": 56000000,
       "ratio": "57.5%"
     },
     {
       "purpose": "투자",
-      "count": 101,
-      "revenue": 33450000,
-      "ratio": "34.7%"
+      "count": 102,
+      "revenue": 33950000,
+      "ratio": "34.8%"
     },
     {
       "purpose": "기타",
       "count": 25,
       "revenue": 7500000,
-      "ratio": "7.8%"
+      "ratio": "7.7%"
     }
   ],
   "by_region": [

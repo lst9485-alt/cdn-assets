@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-10T06:00:18.526712+09:00",
+  "updated": "2026-12-11T06:00:16.160326+09:00",
   "projects": [
     {
       "name": "261213 현금 3억으로 지금 살 수 있는 수도권 아파트 10곳 (+단지리스트 제공)",
+      "type": "file",
+      "app": null,
+      "modified": "2026-12-10",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "가치투자",
       "type": "file",
       "app": null,
       "modified": "2026-12-10",

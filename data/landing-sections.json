@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-10T06:00:44+09:00",
+  "updated": "2026-12-11T06:00:42+09:00",
   "start": "2026-10-08",
-  "visitors": 771,
+  "visitors": 779,
   "sections": [
     {
       "key": "hero",
       "label": "첫 화면",
-      "users": 648,
+      "users": 656,
       "seconds": 41
     },
     {
       "key": "best-reviews",
       "label": "베스트 후기",
-      "users": 558,
-      "seconds": 11
+      "users": 566,
+      "seconds": 12
     },
     {
       "key": "story-hook",
       "label": "문제 인식(분당·일산)",
-      "users": 485,
-      "seconds": 57
+      "users": 492,
+      "seconds": 58
     },
     {
       "key": "curriculum",
       "label": "코칭 내용",
-      "users": 383,
+      "users": 387,
       "seconds": 38
     },
     {
       "key": "reviews-trusted",
       "label": "실제 후기",
-      "users": 328,
+      "users": 332,
       "seconds": 6
     },
     {
       "key": "consultant",
       "label": "내 소개·실적",
-      "users": 332,
-      "seconds": 63
+      "users": 338,
+      "seconds": 62
     },
     {
       "key": "reviews",
       "label": "후기 모음",
-      "users": 319,
-      "seconds": 12
+      "users": 325,
+      "seconds": 14
     },
     {
       "key": "promise",
       "label": "결과 약속",
-      "users": 314,
-      "seconds": 9
+      "users": 319,
+      "seconds": 11
     },
     {
       "key": "pricing",
       "label": "가격",
-      "users": 341,
+      "users": 347,
       "seconds": 33
     },
     {
       "key": "coaching-steps",
       "label": "진행 순서",
-      "users": 327,
-      "seconds": 13
+      "users": 333,
+      "seconds": 12
     },
     {
       "key": "cta",
       "label": "신청 권유 문구",
-      "users": 326,
+      "users": 333,
       "seconds": 5
     },
     {
       "key": "apply-form",
       "label": "신청서",
-      "users": 339,
-      "seconds": 32
+      "users": 346,
+      "seconds": 31
     },
     {
       "key": "faq",
       "label": "자주 묻는 질문",
-      "users": 198,
-      "seconds": 49
+      "users": 202,
+      "seconds": 48
     }
   ]
 }

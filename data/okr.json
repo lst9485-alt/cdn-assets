@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:00:30.296709+09:00",
+  "updated": "2026-12-11T06:00:27.443210+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 200",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1704,
-    "done": 1606,
-    "overdue": 11,
+    "total": 1708,
+    "done": 1614,
+    "overdue": 14,
     "pending": [
       {
         "title": "전자책 작성",
@@ -81,69 +81,19 @@
         "overdue": true
       },
       {
-        "title": "급여&자산체크",
-        "date": "2026-12-10",
-        "overdue": false
-      },
-      {
-        "title": "주간계획 수정",
-        "date": "2026-12-10T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-10T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "체크남&링크, db기입",
-        "date": "2026-12-10T09:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "쓰레드",
-        "date": "2026-12-10T10:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원고",
-        "date": "2026-12-10T10:15:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "콘텐츠 관리시트",
-        "date": "2026-12-10T12:00:00.000+09:00",
-        "overdue": false
-      },
-      {
         "title": "원고완성",
         "date": "2026-12-10T13:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-12-10T13:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "회사인수인계",
-        "date": "2026-12-10T14:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "PPT완료",
-        "date": "2026-12-10T18:15:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "기록",
         "date": "2026-12-10T20:15:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "맥북, 그램 맥미니동기화",
         "date": "2026-12-10T20:45:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "P1~P3/목실감",
@@ -161,6 +111,11 @@
         "overdue": false
       },
       {
+        "title": "PPT완료",
+        "date": "2026-12-11T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
         "date": "2026-12-11T10:15:00.000+09:00",
         "overdue": false
@@ -172,7 +127,7 @@
       },
       {
         "title": "미용실",
-        "date": "2026-12-11T12:00:00.000+09:00",
+        "date": "2026-12-11T11:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -201,28 +156,18 @@
         "overdue": false
       },
       {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-12T08:30:00.000+09:00",
+        "title": "짐체크",
+        "date": "2026-12-11T20:00:00.000+09:00",
         "overdue": false
       },
       {
-        "title": "쓰레드",
-        "date": "2026-12-12T10:00:00.000+09:00",
+        "title": "우리에게 촬영",
+        "date": "2026-12-11T21:00:00.000+09:00",
         "overdue": false
       },
       {
-        "title": "원씽복기",
-        "date": "2026-12-12T13:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-13T08:30:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-12-13T13:30:00.000+09:00",
+        "title": "청소",
+        "date": "2026-12-12T10:30:00.000+09:00",
         "overdue": false
       },
       {
@@ -491,6 +436,41 @@
         "overdue": false
       },
       {
+        "title": "원고완성",
+        "date": "2026-12-24",
+        "overdue": false
+      },
+      {
+        "title": "주간계획 수정",
+        "date": "2026-12-24T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-24T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "date": "2026-12-24T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-24T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "콘텐츠 관리시트",
+        "date": "2026-12-24T12:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-24T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "홍지영 주임 결혼식",
         "date": "2027-01-09",
         "overdue": false
@@ -518,18 +498,6 @@
     ],
     "schedule": [
       {
-        "title": "급여&자산체크",
-        "time": "",
-        "allDay": true,
-        "done": false
-      },
-      {
-        "title": "주간계획 수정",
-        "time": "08:30",
-        "allDay": false,
-        "done": false
-      },
-      {
         "title": "P1~P3/목실감",
         "time": "08:30",
         "allDay": false,
@@ -542,26 +510,32 @@
         "done": false
       },
       {
-        "title": "쓰레드",
-        "time": "10:00",
+        "title": "헬스장 일시정지",
+        "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "원고",
+        "title": "PPT완료",
+        "time": "09:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
         "time": "10:15",
         "allDay": false,
         "done": false
       },
       {
-        "title": "콘텐츠 관리시트",
-        "time": "12:00",
+        "title": "국민은행 입금얘기하기",
+        "time": "11:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "원고완성",
-        "time": "13:00",
+        "title": "미용실",
+        "time": "11:30",
         "allDay": false,
         "done": false
       },
@@ -572,26 +546,38 @@
         "done": false
       },
       {
-        "title": "회사인수인계",
-        "time": "14:30",
+        "title": "강의복습",
+        "time": "14:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "PPT완료",
-        "time": "18:15",
+        "title": "회사짐정리",
+        "time": "15:45",
         "allDay": false,
         "done": false
       },
       {
-        "title": "기록",
-        "time": "20:15",
+        "title": "회사컴퓨터 재부팅",
+        "time": "16:15",
         "allDay": false,
         "done": false
       },
       {
-        "title": "맥북, 그램 맥미니동기화",
-        "time": "20:45",
+        "title": "촬영&편집&업로드",
+        "time": "17:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "짐체크",
+        "time": "20:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "우리에게 촬영",
+        "time": "21:00",
         "allDay": false,
         "done": false
       }
@@ -622,14 +608,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 20,
-      "rate": "71%",
+      "done": 21,
+      "rate": "75%",
       "days": [
-        {
-          "date": "2026-12-04",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-12-05",
           "done": 4,
@@ -652,11 +633,16 @@
         },
         {
           "date": "2026-12-09",
-          "done": 0,
+          "done": 4,
           "total": 4
         },
         {
           "date": "2026-12-10",
+          "done": 1,
+          "total": 4
+        },
+        {
+          "date": "2026-12-11",
           "done": 0,
           "total": 4
         }
