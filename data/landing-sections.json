@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T06:00:42+09:00",
+  "updated": "2026-12-12T06:01:03+09:00",
   "start": "2026-10-08",
-  "visitors": 779,
+  "visitors": 782,
   "sections": [
     {
       "key": "hero",
       "label": "첫 화면",
-      "users": 656,
+      "users": 658,
       "seconds": 41
     },
     {
