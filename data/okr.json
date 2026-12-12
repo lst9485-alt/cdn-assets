@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:00:48.819679+09:00",
+  "updated": "2026-12-13T06:00:38.005577+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 200",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1724,
+    "total": 1729,
     "done": 1626,
-    "overdue": 14,
+    "overdue": 16,
     "pending": [
       {
         "title": "전자책 작성",
@@ -98,12 +98,12 @@
       {
         "title": "넷플릭스, 유튜브 담기",
         "date": "2026-12-12T09:15:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "청소",
         "date": "2026-12-12T10:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "레포트",
@@ -491,6 +491,31 @@
         "overdue": false
       },
       {
+        "title": "촬영&편집&업로드",
+        "date": "2026-12-26",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-26T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "레포트",
+        "date": "2026-12-26T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "쓰레드",
+        "date": "2026-12-26T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-26T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "홍지영 주임 결혼식",
         "date": "2027-01-09",
         "overdue": false
@@ -518,14 +543,14 @@
     ],
     "schedule": [
       {
-        "title": "넷플릭스, 유튜브 담기",
-        "time": "09:15",
+        "title": "레포트",
+        "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "청소",
-        "time": "10:30",
+        "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
+        "time": "09:45",
         "allDay": false,
         "done": false
       }
@@ -556,14 +581,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 21,
-      "rate": "75%",
+      "done": 19,
+      "rate": "68%",
       "days": [
-        {
-          "date": "2026-12-06",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-12-07",
           "done": 4,
@@ -586,11 +606,16 @@
         },
         {
           "date": "2026-12-11",
-          "done": 1,
+          "done": 3,
           "total": 4
         },
         {
           "date": "2026-12-12",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "date": "2026-12-13",
           "done": 0,
           "total": 4
         }
