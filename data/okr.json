@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:00:38.005577+09:00",
+  "updated": "2026-12-14T06:00:30.010577+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 200",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1729,
+    "total": 1732,
     "done": 1626,
-    "overdue": 16,
+    "overdue": 18,
     "pending": [
       {
         "title": "전자책 작성",
@@ -108,12 +108,12 @@
       {
         "title": "레포트",
         "date": "2026-12-13T09:30:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
         "date": "2026-12-13T09:45:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "이렇게산다(성장일지), 메모",
@@ -516,6 +516,21 @@
         "overdue": false
       },
       {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-27T08:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "레포트",
+        "date": "2026-12-27T09:30:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-27T13:30:00.000+09:00",
+        "overdue": false
+      },
+      {
         "title": "홍지영 주임 결혼식",
         "date": "2027-01-09",
         "overdue": false
@@ -543,14 +558,56 @@
     ],
     "schedule": [
       {
+        "title": "이렇게산다(성장일지), 메모",
+        "time": "",
+        "allDay": true,
+        "done": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "time": "08:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "마케팅업체 주정산",
+        "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
         "title": "레포트",
         "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
-        "time": "09:45",
+        "title": "현금영수증&세금계산서 발행",
+        "time": "10:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "주간복기",
+        "time": "11:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "원씽복기",
+        "time": "13:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "숏폼 업로드",
+        "time": "15:00",
         "allDay": false,
         "done": false
       }
@@ -581,14 +638,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 19,
-      "rate": "68%",
+      "done": 15,
+      "rate": "54%",
       "days": [
-        {
-          "date": "2026-12-07",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-12-08",
           "done": 4,
@@ -616,6 +668,11 @@
         },
         {
           "date": "2026-12-13",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "date": "2026-12-14",
           "done": 0,
           "total": 4
         }
