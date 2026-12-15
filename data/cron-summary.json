@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T06:00:38.998087+09:00",
+  "updated": "2026-12-16T06:01:24.772683+09:00",
   "summary": {
     "정상": 86,
     "정리 필요": 0,
-    "꺼짐": 3
+    "꺼짐": 6
   },
   "important": [
     {
@@ -642,7 +642,7 @@
       "name": "routine-score-ask",
       "title": "routine-score-ask",
       "room": "확인 필요",
-      "description": "어제 루틴 기록 — 매일 9시 HQ 방으로 캘린더 그림·어제 기록 글·체크 버튼을 보낸다(점수 있어도 보냄, 11/28~). 답장하면 OpenClaw HQ 봇이 노션에 넣음",
+      "description": "어제 루틴 기록 — 매일 9시 HQ 방으로 캘린더 그림·어제 기록 글·체크 버튼을 보낸다(점수 있어도 보냄, 11/28~). 답장하면 OpenClaw HQ 봇이 노션에 넣음. 1/29까지는 LA 시간 (그 뒤 저절로 한국 시간)",
       "cron": "0 9 * * *",
       "day": "매일",
       "time": "09:00",
@@ -656,7 +656,7 @@
       "name": "onething-review-ask",
       "title": "onething-review-ask",
       "room": "확인 필요",
-      "description": "당일 원씽 복기 — 매일 13:30 노션 루틴 오늘 원씽을 HQ 방으로. 답장하면 OpenClaw HQ 봇이 복기 칸에 넣고 캘린더 원씽복기 완료",
+      "description": "당일 원씽 복기 — 매일 13:30 노션 루틴 오늘 원씽을 HQ 방으로. 답장하면 OpenClaw HQ 봇이 복기 칸에 넣고 캘린더 원씽복기 완료. 1/29까지는 LA 시간 (그 뒤 저절로 한국 시간)",
       "cron": "30 13 * * *",
       "day": "매일",
       "time": "13:30",
@@ -726,7 +726,7 @@
       "name": "cafe-watch",
       "title": "cafe-watch",
       "room": "확인 필요",
-      "description": "카페 알림 — 10분마다 네이버 카페(ourmoney7)를 보고(질문하기는 로그인 쿠키), 새 질문(닉네임·내용, 노션으로 코칭 손님인지 표시)·스탭만 보기 안 한 질문(자동 댓글 후 12시간 뒤 삭제, 내용은 logs/cafe-watch/deleted)·20시간 답변 없는 질문(밤 22~9시면 그 전 21시)·새 가입·새 후기가 있을 때만 비즈 방. 질문 알림 전에 먼저 levelup.py(자동 등업 — 코칭·특강 손님 모두 카페는 동네주민, 노션 카페등급만 코칭회원/동네주민·코칭 후기 기록·질문 기간 끝 알림), 그다음 review-note.py(특강 후기에 좋아요 + 자료 메일 — 11/30까지만 자동, 그 뒤와 애매한 건 비즈 방에 물어봄, 2026-10-31. 11/2부터 쪽지 대신 메일), note-watch.py(네이버 쪽지함 확인)는 2026-11-03 끔 — 쪽지 30일 금지, 쪽지는 보내기·확인 모두 안 함. 기록 logs/cafe-watch",
+      "description": "카페 알림 — 10분마다 네이버 카페(ourmoney7)를 보고(질문하기는 로그인 쿠키), 새 질문(닉네임·내용, 노션으로 코칭 손님인지 표시)·스탭만 보기 안 한 질문(자동 댓글 후 12시간 뒤 삭제, 내용은 logs/cafe-watch/deleted)·12시간 답변 없는 질문(밤 22~9시면 아침 9시)·20시간 답변 없는 질문(밤 22~9시면 그 전 21시, 단 태기 미국 체류 중 2027-01-29까지(routine_common.LA_END)는 밤 상관없이 딱 12·20시간)·새 가입·새 후기가 있을 때만 비즈 방. 질문 알림 전에 먼저 levelup.py(자동 등업 — 코칭·특강 손님 모두 카페는 동네주민, 노션 카페등급만 코칭회원/동네주민·코칭 후기 기록·질문 기간 끝 알림), 그다음 review-note.py(특강 후기에 좋아요 + 자료 메일 — 11/30까지만 자동, 그 뒤와 애매한 건 비즈 방에 물어봄, 2026-10-31. 11/2부터 쪽지 대신 메일), note-watch.py(네이버 쪽지함 확인)는 2026-11-03 끔 — 쪽지 30일 금지, 쪽지는 보내기·확인 모두 안 함. 기록 logs/cafe-watch",
       "cron": "*/10 * * * *",
       "day": "매일",
       "time": "*:*/10",
@@ -772,11 +772,11 @@
       "cron": "* * * * *",
       "day": "매일",
       "time": "매분",
-      "status": "정상",
+      "status": "꺼짐",
       "script": "lecture-submit-alert.sh",
       "registered": true,
       "scriptExists": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "lecture-confirm",
@@ -786,11 +786,11 @@
       "cron": "*/10 8-22 * * *",
       "day": "매일",
       "time": "8-22:*/10",
-      "status": "정상",
+      "status": "꺼짐",
       "script": "lecture-confirm.sh",
       "registered": true,
       "scriptExists": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "lecture-pay-match",
@@ -800,11 +800,11 @@
       "cron": "*/5 * * * *",
       "day": "매일",
       "time": "*:*/5",
-      "status": "정상",
+      "status": "꺼짐",
       "script": "lecture-pay-match.sh",
       "registered": true,
       "scriptExists": true,
-      "enabled": true
+      "enabled": false
     },
     {
       "name": "fin-income-watch",
@@ -894,7 +894,7 @@
       "name": "meal-order",
       "title": "meal-order",
       "room": "확인 필요",
-      "description": "식사주문 알림 — 영업일 10:30, 새로운 식사체크 시트 캡처 + 오늘 날짜 적은 사람·메뉴를 낙서장 방으로 (임승택 칸 제외, 아무도 없으면 없다고). 공휴일은 건너뜀",
+      "description": "식사주문 알림 — (2027-01-31까지 쉼, 2/1부터 저절로) 영업일 10:30, 새로운 식사체크 시트 캡처 + 오늘 날짜 적은 사람·메뉴를 낙서장 방으로 (임승택 칸 제외, 아무도 없으면 없다고). 공휴일은 건너뜀",
       "cron": "30 10 * * 1-5",
       "day": "1-5",
       "time": "10:30",
@@ -1104,12 +1104,26 @@
       "name": "dosun-check",
       "title": "dosun-check",
       "room": "확인 필요",
-      "description": "도순도치 방 10시에 원씽·복기 #윤지·#태기 밑이 빈 사람에게 '윤지야/태기야 안했어'",
+      "description": "도순도치 방 10시에 원씽·복기 #윤지·#태기 밑이 빈 사람에게 '윤지야/태기야 안했어' (1/29까지 태기는 dosun-check-taegi가 LA 10시에)",
       "cron": "0 10 * * *",
       "day": "매일",
       "time": "10:00",
       "status": "정상",
       "script": "dosun-daily.sh check",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "dosun-check-taegi",
+      "title": "dosun-check-taegi",
+      "room": "확인 필요",
+      "description": "태기 미국 체류 동안 — LA 시간 10시에 도순도치 방 #태기 밑이 비었으면 '태기야 안했어'. 1/29까지, 그 뒤엔 아무것도 안 함",
+      "cron": "0 10 * * *",
+      "day": "매일",
+      "time": "10:00",
+      "status": "정상",
+      "script": "dosun-daily.sh check-taegi",
       "registered": true,
       "scriptExists": true,
       "enabled": true
@@ -1306,6 +1320,34 @@
       "time": "11,18:0",
       "status": "정상",
       "script": "realestate-stats.sh",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "hometax-weekly",
+      "title": "hometax-weekly",
+      "room": "확인 필요",
+      "description": "현금영수증 확인 — 매주 월 10시 상담·특강 미발행과 통장 입금을 맞춰 봄. 없으면 \"없음\" + 노션 캘린더 완료, 있으면 명단과 \"발행하세요\"를 HQ 방으로",
+      "cron": "0 10 * * 1",
+      "day": "월요일",
+      "time": "10:00",
+      "status": "정상",
+      "script": "hometax-weekly.sh",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
+    },
+    {
+      "name": "hometax-remind",
+      "title": "hometax-remind",
+      "room": "확인 필요",
+      "description": "현금영수증 다시 알림 — 화 10시, 월요일에 알린 게 아직 남아 있을 때만 HQ 방에 한 번 더. 다 했으면 안 보냄",
+      "cron": "0 10 * * 2",
+      "day": "2",
+      "time": "10:00",
+      "status": "정상",
+      "script": "hometax-weekly.sh remind",
       "registered": true,
       "scriptExists": true,
       "enabled": true
