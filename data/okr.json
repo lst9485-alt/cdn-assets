@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:01:08.945292+09:00",
+  "updated": "2026-12-17T06:00:57.063387+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 100",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1732,
-    "done": 1634,
-    "overdue": 18,
+    "total": 1737,
+    "done": 1638,
+    "overdue": 19,
     "pending": [
       {
         "title": "전자책 작성",
@@ -96,49 +96,29 @@
         "overdue": true
       },
       {
-        "title": "숏폼 업로드",
-        "date": "2026-12-15T08:30:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "쓰레드",
-        "date": "2026-12-15T09:45:00.000-08:00",
-        "overdue": true
-      },
-      {
         "title": "주제선정&썸네일&제목",
         "date": "2026-12-15T10:30:00.000-08:00",
         "overdue": true
       },
       {
-        "title": "자료수집&도입부",
-        "date": "2026-12-15T17:00:00.000-08:00",
-        "overdue": true
-      },
-      {
         "title": "P1~P3/목실감",
         "date": "2026-12-16T08:30:00.000-08:00",
-        "overdue": false
-      },
-      {
-        "title": "체크남&링크, db기입",
-        "date": "2026-12-16T09:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원고",
         "date": "2026-12-16T09:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원씽복기",
         "date": "2026-12-16T13:30:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "강의",
         "date": "2026-12-16T17:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "주간계획 수정",
@@ -491,6 +471,31 @@
         "overdue": false
       },
       {
+        "title": "자료수집&도입부",
+        "date": "2026-12-30",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2026-12-30T08:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "date": "2026-12-30T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "레포트",
+        "date": "2026-12-30T09:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2026-12-30T13:30:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "홍지영 주임 결혼식",
         "date": "2027-01-09",
         "overdue": false
@@ -518,13 +523,19 @@
     ],
     "schedule": [
       {
+        "title": "주간계획 수정",
+        "time": "08:30",
+        "allDay": false,
+        "done": false
+      },
+      {
         "title": "P1~P3/목실감",
         "time": "08:30",
         "allDay": false,
         "done": false
       },
       {
-        "title": "원고",
+        "title": "원고완성",
         "time": "09:00",
         "allDay": false,
         "done": false
@@ -532,6 +543,12 @@
       {
         "title": "체크남&링크, db기입",
         "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "콘텐츠 관리시트",
+        "time": "12:00",
         "allDay": false,
         "done": false
       },
@@ -574,14 +591,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 8,
-      "rate": "29%",
+      "done": 4,
+      "rate": "14%",
       "days": [
-        {
-          "date": "2026-12-10",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-12-11",
           "done": 3,
@@ -609,6 +621,11 @@
         },
         {
           "date": "2026-12-16",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "date": "2026-12-17",
           "done": 0,
           "total": 4
         }
