@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:00:59.609643+09:00",
+  "updated": "2026-12-22T06:00:45.578549+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 100",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1760,
-    "done": 1658,
-    "overdue": 22,
+    "total": 1769,
+    "done": 1660,
+    "overdue": 29,
     "pending": [
       {
         "title": "전자책 작성",
@@ -138,47 +138,37 @@
       {
         "title": "이렇게산다(성장일지), 메모",
         "date": "2026-12-21",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "고딩친구들 모임준비",
         "date": "2026-12-21",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "P1~P3/목실감",
         "date": "2026-12-21T08:30:00.000-08:00",
-        "overdue": false
-      },
-      {
-        "title": "마케팅업체 주정산",
-        "date": "2026-12-21T09:00:00.000+09:00",
-        "overdue": false
-      },
-      {
-        "title": "체크남&링크, db기입",
-        "date": "2026-12-21T09:00:00.000+09:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "현금영수증&세금계산서 발행",
         "date": "2026-12-21T10:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "주간복기",
         "date": "2026-12-21T11:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원씽복기",
         "date": "2026-12-21T13:30:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원고",
         "date": "2026-12-21T18:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "P1~P3/목실감",
@@ -506,8 +496,53 @@
         "overdue": false
       },
       {
+        "title": "숏폼 업로드",
+        "date": "2027-01-03T09:00:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "원씽복기",
         "date": "2027-01-03T13:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "이렇게산다(성장일지), 메모",
+        "date": "2027-01-04",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2027-01-04T08:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "마케팅업체 주정산",
+        "date": "2027-01-04T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "date": "2027-01-04T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "레포트",
+        "date": "2027-01-04T09:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "현금영수증&세금계산서 발행",
+        "date": "2027-01-04T10:00:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "주간복기",
+        "date": "2027-01-04T11:00:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2027-01-04T13:30:00.000-08:00",
         "overdue": false
       },
       {
@@ -538,26 +573,8 @@
     ],
     "schedule": [
       {
-        "title": "이렇게산다(성장일지), 메모",
-        "time": "",
-        "allDay": true,
-        "done": false
-      },
-      {
-        "title": "고딩친구들 모임준비",
-        "time": "",
-        "allDay": true,
-        "done": false
-      },
-      {
         "title": "P1~P3/목실감",
         "time": "08:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "마케팅업체 주정산",
-        "time": "09:00",
         "allDay": false,
         "done": false
       },
@@ -568,14 +585,14 @@
         "done": false
       },
       {
-        "title": "현금영수증&세금계산서 발행",
+        "title": "쓰레드",
         "time": "10:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "주간복기",
-        "time": "11:00",
+        "title": "1년차 메시지(잊지 않고 기억하고있다, 상담이후로 투자도 놓지않고 꾸준히 관심가지고 있는지 궁금하다. 혹시 궁금한점은 여기에 질문남기면, 간단하게라도 답변주겠다. 이런내용?)",
+        "time": "10:00",
         "allDay": false,
         "done": false
       },
@@ -586,8 +603,8 @@
         "done": false
       },
       {
-        "title": "원고",
-        "time": "18:00",
+        "title": "원고완성",
+        "time": "19:30",
         "allDay": false,
         "done": false
       }
@@ -618,14 +635,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 16,
-      "rate": "57%",
+      "done": 14,
+      "rate": "50%",
       "days": [
-        {
-          "date": "2026-12-15",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-12-16",
           "done": 3,
@@ -648,11 +660,16 @@
         },
         {
           "date": "2026-12-20",
-          "done": 0,
+          "done": 2,
           "total": 4
         },
         {
           "date": "2026-12-21",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "date": "2026-12-22",
           "done": 0,
           "total": 4
         }
