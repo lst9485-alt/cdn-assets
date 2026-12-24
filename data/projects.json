@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T06:00:05.500669+09:00",
+  "updated": "2026-12-25T06:00:51.741084+09:00",
   "projects": [
     {
       "name": "261227 급매 나왔다고 바로 계약하지 마세요! 이 2가지만 거르세요",
       "type": "file",
       "app": null,
-      "modified": "2026-12-24",
+      "modified": "2026-12-25",
       "status": null,
       "next": null
     },
@@ -22,14 +22,6 @@
       "type": "folder",
       "app": null,
       "modified": "2026-12-23",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "가치투자",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-10",
       "status": null,
       "next": null
     },

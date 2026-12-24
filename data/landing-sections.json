@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-24T06:00:32+09:00",
+  "updated": "2026-12-25T06:01:12+09:00",
   "start": "2026-10-08",
-  "visitors": 879,
+  "visitors": 881,
   "sections": [
     {
       "key": "hero",
       "label": "첫 화면",
-      "users": 743,
+      "users": 745,
       "seconds": 38
     },
     {
       "key": "best-reviews",
       "label": "베스트 후기",
-      "users": 636,
-      "seconds": 31
+      "users": 638,
+      "seconds": 30
     },
     {
       "key": "story-hook",
       "label": "문제 인식(분당·일산)",
-      "users": 554,
+      "users": 555,
       "seconds": 79
     },
     {
@@ -42,7 +42,7 @@
     {
       "key": "reviews",
       "label": "후기 모음",
-      "users": 364,
+      "users": 365,
       "seconds": 14
     },
     {
@@ -54,31 +54,31 @@
     {
       "key": "pricing",
       "label": "가격",
-      "users": 385,
+      "users": 386,
       "seconds": 36
     },
     {
       "key": "coaching-steps",
       "label": "진행 순서",
-      "users": 369,
+      "users": 370,
       "seconds": 13
     },
     {
       "key": "cta",
       "label": "신청 권유 문구",
-      "users": 373,
+      "users": 374,
       "seconds": 5
     },
     {
       "key": "apply-form",
       "label": "신청서",
-      "users": 386,
+      "users": 387,
       "seconds": 31
     },
     {
       "key": "faq",
       "label": "자주 묻는 질문",
-      "users": 225,
+      "users": 226,
       "seconds": 47
     }
   ]
