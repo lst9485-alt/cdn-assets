@@ -1118,7 +1118,6 @@
   #successModal .promo-box { margin-top:16px; border-radius:14px; overflow:hidden; border:1.5px solid #bfdbfe; }
   #successModal .promo-box .pb-good { display:flex; align-items:center; gap:8px; padding:12px 16px; background:#eff6ff; color:#1d4ed8; font-size:13.5px; font-weight:800; }
   #successModal .promo-box .ul { text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2px; }
-  #successModal .promo-box .pb-warn { display:flex; align-items:center; gap:8px; padding:12px 16px; background:#fef2f2; color:#DC2626; font-size:13px; font-weight:800; border-top:1px dashed #fecaca; line-height:1.4; }
   #successModal .promo-box iconify-icon { font-size:17px; flex-shrink:0; }
   #successModal .pay-bank-full { margin-top:16px; border:1px solid #dbe4ff; background:#f6f9ff; border-radius:16px; padding:18px 20px; }
   #successModal .pay-bank-full h4 { font-family:'GmarketSans',Pretendard,sans-serif; font-weight:900; font-size:17px; color:#0a1638; margin:0 0 12px; display:flex; align-items:center; justify-content:flex-start; gap:8px; }
@@ -1136,6 +1135,12 @@
   #successModal .card-link:hover { border-color:#1747d4; background:#f6f9ff; }
   #successModal .card-link .sub { font-size:11.5px; color:#94a3b8; font-weight:600; }
   #successModal .card-link .right { display:inline-flex; align-items:center; gap:4px; color:#1747d4; font-weight:900; }
+  /* 2026-12-27 바꾼 모양. .receipt를 붙여 더 세게 — 아임웹 공통 Header Code에 남은 옛 모양이 이 코드보다 뒤에 와서 덮는다 */
+  #successModal .receipt .card-link { padding:13px 16px; border:1.5px solid #1747d4; }
+  #successModal .receipt .card-link .sub { font-size:12px; color:#64748b; font-weight:700; }
+  #successModal .receipt .card-link .right { font-size:15px; }
+  #successModal .receipt .ask-line { margin:14px 0 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px; font-size:13px; color:#64748b; font-weight:600; }
+  #successModal .receipt .ask-line .kakao-mini { margin-top:0; }
   #successModal .footer-info { margin-top:16px; padding-top:10px; border-top:1px solid #f3f4f6; }
   #successModal .footer-info p { margin:0; font-size:11px; color:#9ca3af; line-height:1.5; }
   @media (max-width: 720px) {

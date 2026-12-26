@@ -88,8 +88,8 @@
             hubVisible: true,
             groupLabel: '공통',
             imwebCode: 'homepage/head-code-imweb.html',
-            dateSuffix: '5',
-            imwebDate: '2026-11-16'
+            dateSuffix: '1',
+            imwebDate: '2026-12-27'
           },
           {
             id: 'imweb-footer-code',
@@ -123,8 +123,8 @@
             hubVisible: true,
             groupLabel: '코칭',
             imwebCode: 'homepage/coaching-all-v3-imweb-copy.html',
-            dateSuffix: '3',
-            imwebDate: '2026-11-26'
+            dateSuffix: '1',
+            imwebDate: '2026-12-27'
           },
           {
             id: 'main-page',
