@@ -31,6 +31,13 @@
     if (/\/counsel$|\/coaching-all-v3(?:\.html)?$/.test(location.pathname.replace(/\/+$/, ''))) {
       bar.setAttribute('data-landing-page', 'true');
     }
+    // 카드결제 화면(/shop_payment)은 위 막대와 아임웹 이름·메뉴 줄을 둘 다 없앤다 — 결제하다 나갈 곳을 줄임 (2026-12-27 사용자)
+    if (/^\/shop_payment(\/|$)/.test(location.pathname)) {
+      bar.setAttribute('data-landing-page', 'true');
+      var hide = document.createElement('style');
+      hide.textContent = '#doz_header_wrap { display: none !important; }';
+      document.head.appendChild(hide);
+    }
     var switcher = document.querySelector('[data-draft-switcher]');
     var stickyTop = switcher ? switcher.offsetHeight : 0;
 

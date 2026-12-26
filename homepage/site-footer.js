@@ -57,6 +57,13 @@
       '</div>'
     ].join('');
 
+    // 카드결제 화면(/shop_payment)은 회사 정보만 작게 남긴다 — 이름·유튜브·메뉴·환불규정·약관 링크를 뺌 (2026-12-27 사용자)
+    if (/^\/shop_payment(\/|$)/.test(location.pathname)) {
+      var info = footer.querySelector('[data-footer-info]');
+      info.style.cssText = 'max-width:1100px;margin:0 auto;color:#94a3b8;font-size:11px;line-height:1.8';
+      footer.replaceChildren(info);
+    }
+
     document.body.appendChild(footer);
 
     var style = document.createElement('style');
