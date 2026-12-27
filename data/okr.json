@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:00:36.025341+09:00",
+  "updated": "2026-12-28T06:00:26.501416+09:00",
   "okr": [
     {
       "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 100",
@@ -21,9 +21,9 @@
     }
   ],
   "tasks": {
-    "total": 1805,
-    "done": 1693,
-    "overdue": 14,
+    "total": 1810,
+    "done": 1696,
+    "overdue": 15,
     "pending": [
       {
         "title": "전자책 작성",
@@ -61,88 +61,58 @@
         "overdue": true
       },
       {
-        "title": "책 수정",
-        "date": "2026-12-26T11:00:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-12-26T13:30:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "상담신청해보기",
-        "date": "2026-12-26T14:45:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "주제선정&썸네일&제목",
-        "date": "2026-12-26T17:00:00.000+00:00",
-        "overdue": true
-      },
-      {
-        "title": "자료수집&도입부",
-        "date": "2026-12-26T18:00:00.000+00:00",
-        "overdue": true
-      },
-      {
-        "title": "원고완성",
-        "date": "2026-12-26T18:30:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "레포트",
-        "date": "2026-12-26T21:00:00.000+00:00",
-        "overdue": true
-      },
-      {
         "title": "연차 취합",
         "date": "2026-12-27",
-        "overdue": false
-      },
-      {
-        "title": "원고",
-        "date": "2026-12-27T01:30:00.000+00:00",
-        "overdue": false
-      },
-      {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-27T08:30:00.000-08:00",
-        "overdue": false
-      },
-      {
-        "title": "PPT완료",
-        "date": "2026-12-27T10:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "강의복습",
         "date": "2026-12-27T12:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원씽복기",
         "date": "2026-12-27T13:30:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
-        "title": "정규강의 틀잡기",
-        "date": "2026-12-27T15:15:00.000-08:00",
-        "overdue": false
-      },
-      {
-        "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
-        "date": "2026-12-27T17:30:00.000-08:00",
-        "overdue": false
+        "title": "주제선정&썸네일&제목",
+        "date": "2026-12-27T17:00:00.000+00:00",
+        "overdue": true
       },
       {
         "title": "숏폼 업로드",
-        "date": "2026-12-27T20:30:00.000-08:00",
-        "overdue": false
+        "date": "2026-12-27T17:45:00.000-08:00",
+        "overdue": true
+      },
+      {
+        "title": "원고완성",
+        "date": "2026-12-27T20:00:00.000-08:00",
+        "overdue": true
+      },
+      {
+        "title": "자료수집&도입부",
+        "date": "2026-12-27T22:00:00.000+00:00",
+        "overdue": true
+      },
+      {
+        "title": "PPT완료",
+        "date": "2026-12-27T22:30:00.000-08:00",
+        "overdue": true
       },
       {
         "title": "이렇게산다(성장일지), 메모",
         "date": "2026-12-28",
+        "overdue": false
+      },
+      {
+        "title": "원고",
+        "date": "2026-12-28T00:30:00.000+00:00",
+        "overdue": false
+      },
+      {
+        "title": "레포트",
+        "date": "2026-12-28T02:30:00.000+00:00",
         "overdue": false
       },
       {
@@ -181,6 +151,11 @@
         "overdue": false
       },
       {
+        "title": "책 수정",
+        "date": "2026-12-28T17:15:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "촬영&편집&업로드",
         "date": "2026-12-28T19:00:00.000-08:00",
         "overdue": false
@@ -211,6 +186,11 @@
         "overdue": false
       },
       {
+        "title": "정규강의 틀잡기",
+        "date": "2026-12-29T11:45:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "원씽복기",
         "date": "2026-12-29T13:30:00.000-08:00",
         "overdue": false
@@ -233,6 +213,11 @@
       {
         "title": "레포트",
         "date": "2026-12-30T11:00:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "유튜브 게시물: 댓글 이벤트 올리기 (궁금한 것 댓글로 받고 답하기, 하루만)",
+        "date": "2026-12-30T12:30:00.000-08:00",
         "overdue": false
       },
       {
@@ -531,6 +516,16 @@
         "overdue": false
       },
       {
+        "title": "P1~P3/목실감",
+        "date": "2027-01-10T08:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2027-01-10T13:30:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "비즈니스PT 또 나갔는지 보기",
         "date": "2027-01-17T14:30:00.000-08:00",
         "overdue": false
@@ -561,6 +556,21 @@
         "overdue": false
       },
       {
+        "title": "결제 재안내 카톡 다시 세기",
+        "date": "2027-02-26",
+        "overdue": false
+      },
+      {
+        "title": "상표 신청: 나라 지원 공고 확인하고 바로 준비",
+        "date": "2027-02-26T10:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "정규강의 1기 시작",
+        "date": "2027-02-27",
+        "overdue": false
+      },
+      {
         "title": "부동산 타이거 구독 끝났는지 확인",
         "date": "2027-03-25",
         "overdue": false
@@ -588,14 +598,20 @@
     ],
     "schedule": [
       {
-        "title": "연차 취합",
+        "title": "이렇게산다(성장일지), 메모",
         "time": "",
         "allDay": true,
         "done": false
       },
       {
         "title": "원고",
-        "time": "01:30",
+        "time": "00:30",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "레포트",
+        "time": "02:30",
         "allDay": false,
         "done": false
       },
@@ -606,14 +622,20 @@
         "done": false
       },
       {
-        "title": "PPT완료",
-        "time": "10:00",
+        "title": "마케팅업체 주정산",
+        "time": "09:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "강의복습",
-        "time": "12:00",
+        "title": "체크남&링크, db기입",
+        "time": "09:00",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "레포트",
+        "time": "09:30",
         "allDay": false,
         "done": false
       },
@@ -624,20 +646,26 @@
         "done": false
       },
       {
-        "title": "정규강의 틀잡기",
-        "time": "15:15",
+        "title": "현금영수증&세금계산서 발행",
+        "time": "14:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "설문조사 이런주제로 얘기듣고싶다. 1번 부동산어떤곳. 2번주식. 3번 몇억대아파트. 4번 지역대추천. 절반 주식관련, 절반 부동산관련. ",
-        "time": "17:30",
+        "title": "주간복기",
+        "time": "15:00",
         "allDay": false,
         "done": false
       },
       {
-        "title": "숏폼 업로드",
-        "time": "20:30",
+        "title": "책 수정",
+        "time": "17:15",
+        "allDay": false,
+        "done": false
+      },
+      {
+        "title": "촬영&편집&업로드",
+        "time": "19:00",
         "allDay": false,
         "done": false
       }
@@ -672,11 +700,6 @@
       "rate": "61%",
       "days": [
         {
-          "date": "2026-12-21",
-          "done": 1,
-          "total": 4
-        },
-        {
           "date": "2026-12-22",
           "done": 4,
           "total": 4
@@ -698,11 +721,16 @@
         },
         {
           "date": "2026-12-26",
-          "done": 1,
+          "done": 2,
           "total": 4
         },
         {
           "date": "2026-12-27",
+          "done": 0,
+          "total": 4
+        },
+        {
+          "date": "2026-12-28",
           "done": 0,
           "total": 4
         }
