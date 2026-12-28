@@ -1,85 +1,85 @@
 {
-  "updated": "2026-12-28T06:00:40+09:00",
+  "updated": "2026-12-29T06:00:29+09:00",
   "start": "2026-10-08",
-  "visitors": 886,
+  "visitors": 903,
   "sections": [
     {
       "key": "hero",
       "label": "첫 화면",
-      "users": 750,
+      "users": 764,
       "seconds": 38
     },
     {
       "key": "best-reviews",
       "label": "베스트 후기",
-      "users": 640,
+      "users": 650,
       "seconds": 30
     },
     {
       "key": "story-hook",
       "label": "문제 인식(분당·일산)",
-      "users": 557,
+      "users": 566,
       "seconds": 79
     },
     {
       "key": "curriculum",
       "label": "코칭 내용",
-      "users": 435,
+      "users": 440,
       "seconds": 37
     },
     {
       "key": "reviews-trusted",
       "label": "실제 후기",
-      "users": 371,
+      "users": 375,
       "seconds": 6
     },
     {
       "key": "consultant",
       "label": "내 소개·실적",
-      "users": 380,
-      "seconds": 58
+      "users": 384,
+      "seconds": 57
     },
     {
       "key": "reviews",
       "label": "후기 모음",
-      "users": 367,
+      "users": 371,
       "seconds": 14
     },
     {
       "key": "promise",
       "label": "결과 약속",
-      "users": 356,
-      "seconds": 12
+      "users": 360,
+      "seconds": 11
     },
     {
       "key": "pricing",
       "label": "가격",
-      "users": 388,
+      "users": 391,
       "seconds": 36
     },
     {
       "key": "coaching-steps",
       "label": "진행 순서",
-      "users": 372,
-      "seconds": 13
+      "users": 375,
+      "seconds": 12
     },
     {
       "key": "cta",
       "label": "신청 권유 문구",
-      "users": 376,
+      "users": 378,
       "seconds": 5
     },
     {
       "key": "apply-form",
       "label": "신청서",
-      "users": 390,
+      "users": 392,
       "seconds": 30
     },
     {
       "key": "faq",
       "label": "자주 묻는 질문",
-      "users": 228,
-      "seconds": 46
+      "users": 229,
+      "seconds": 47
     }
   ]
 }

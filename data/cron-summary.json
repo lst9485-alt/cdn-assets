@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T06:00:41.783410+09:00",
+  "updated": "2026-12-29T06:00:31.261041+09:00",
   "summary": {
-    "정상": 89,
+    "정상": 90,
     "정리 필요": 0,
     "꺼짐": 11
   },
@@ -880,7 +880,7 @@
       "name": "post-report",
       "title": "post-report",
       "room": "확인 필요",
-      "description": "지난주 SNS 성과 — 숫자를 모아 Claude가 '평소보다 나았던 것→그래서 이번 주는(못했던 건 개선에)→한 주 전체' 모양으로 씀(숫자 목록은 '자세히') → 마케팅 방, 매주 월 9시",
+      "description": "지난주 SNS 성과 — 스레드끼리·쇼츠끼리·틱톡끼리 묶어 내 것부터, 다른 사람 것까지 (누르면 펼쳐지는 칸) → 마케팅 방, 매주 월 9시",
       "cron": "0 9 * * 1",
       "day": "월요일",
       "time": "09:00",
@@ -1309,6 +1309,20 @@
       "registered": true,
       "scriptExists": true,
       "enabled": false
+    },
+    {
+      "name": "stock-study",
+      "title": "stock-study",
+      "room": "확인 필요",
+      "description": "주식 스터디 자료 — 태기 있는 곳 매일 아침 9시, 투자 방 공부 칸. 월 산업과 볼 회사 세 곳 / 화·수·목 회사 하나씩 / 금 세 곳 나란히 / 토 아직 안 고른 회사(없으면 안 보냄) / 일 다음 주 산업과 세 곳. 글은 소넷, 숫자·출처는 프로그램. 노트는 11_주식스터디",
+      "cron": "0 9 * * *",
+      "day": "매일",
+      "time": "09:00",
+      "status": "정상",
+      "script": "../stock-study/study.py send",
+      "registered": true,
+      "scriptExists": true,
+      "enabled": true
     },
     {
       "name": "realestate-stats",
