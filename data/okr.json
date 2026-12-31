@@ -1,29 +1,47 @@
 {
-  "updated": "2026-12-31T06:00:51.430364+09:00",
+  "updated": "2027-01-01T06:00:45.810142+09:00",
   "okr": [
     {
-      "title": "12월 : 미국 + 홈페이지 + 정규준비 / 상담 100",
+      "title": "2월 : 정규모집 / 상담600+정규320",
+      "target": 920,
+      "current": null,
+      "rate": "🔴 0%"
+    },
+    {
+      "title": "1월 : 출산 + 정규준비 / 상담 신청 6명",
+      "target": 6,
+      "current": null,
+      "rate": "🔴 0%"
+    },
+    {
+      "title": "3월 : 정규 1기 진행 / 상담600",
+      "target": 600,
+      "current": null,
+      "rate": "🔴 0%"
+    },
+    {
+      "title": "전환율 3% 달성(랜딩 업글)",
+      "target": 10,
+      "current": 7,
+      "rate": "🟢 70%"
+    },
+    {
+      "title": "구독자 2만(1월1일 13,356명)",
+      "target": 6644,
+      "current": 3622,
+      "rate": "🟡 55%"
+    },
+    {
+      "title": "홈페이지 가입 100명",
       "target": 100,
-      "current": 13,
-      "rate": "🔴 13%"
-    },
-    {
-      "title": "11월 : 특강 / 상담300+특강500",
-      "target": 800,
-      "current": 416,
-      "rate": "🟡 52%"
-    },
-    {
-      "title": "10월 : 특강 / 상담400+특강700",
-      "target": 1100,
-      "current": 857,
-      "rate": "🟢 78%"
+      "current": 0,
+      "rate": "🔴 0%"
     }
   ],
   "tasks": {
-    "total": 1835,
-    "done": 1715,
-    "overdue": 16,
+    "total": 1847,
+    "done": 1719,
+    "overdue": 20,
     "pending": [
       {
         "title": "전자책 작성",
@@ -72,101 +90,61 @@
       },
       {
         "title": "레포트",
-        "date": "2026-12-30T03:30:00.000+00:00",
-        "overdue": true
-      },
-      {
-        "title": "썸제",
-        "date": "2026-12-30T09:00:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "릴스만들어보기",
-        "date": "2026-12-30T10:45:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "레포트",
         "date": "2026-12-30T11:00:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "원씽복기",
-        "date": "2026-12-30T13:30:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "pt복습",
-        "date": "2026-12-30T15:30:00.000-08:00",
-        "overdue": true
-      },
-      {
-        "title": "도입부",
-        "date": "2026-12-30T17:00:00.000-08:00",
         "overdue": true
       },
       {
         "title": "세무사에게 법인 주식 지난달 거래내역·입출금 내역 보내기",
         "date": "2026-12-31",
-        "overdue": false
+        "overdue": true
       },
       {
-        "title": "P1~P3/목실감",
-        "date": "2026-12-31T08:30:00.000-08:00",
-        "overdue": false
-      },
-      {
-        "title": "체크남&링크, db기입",
-        "date": "2026-12-31T09:00:00.000+09:00",
-        "overdue": false
+        "title": "출산서류체크",
+        "date": "2026-12-31T09:00:00.000-08:00",
+        "overdue": true
       },
       {
         "title": "월간 복기 okr점검(+키플링)",
         "date": "2026-12-31T10:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
-        "title": "원고완성",
+        "title": "썸제",
         "date": "2026-12-31T10:30:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "주간계획 수정",
         "date": "2026-12-31T11:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "콘텐츠 관리시트",
         "date": "2026-12-31T12:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "원씽복기",
         "date": "2026-12-31T13:30:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "1년차 메시지(잊지 않고 기억하고있다, 상담이후로 투자도 놓지않고 꾸준히 관심가지고 있는지 궁금하다. 혹시 궁금한점은 여기에 질문남기면, 간단하게라도 답변주겠다. 이런내용?)",
         "date": "2026-12-31T15:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
-        "title": "PPT",
-        "date": "2026-12-31T16:30:00.000-08:00",
-        "overdue": false
+        "title": "도입부",
+        "date": "2026-12-31T16:15:00.000-08:00",
+        "overdue": true
       },
       {
         "title": "정규강의 틀잡기",
         "date": "2026-12-31T18:00:00.000-08:00",
-        "overdue": false
+        "overdue": true
       },
       {
         "title": "랜딩 점검",
-        "date": "2027-01-01",
-        "overdue": false
-      },
-      {
-        "title": "동행임장 - 마감으로 변경",
         "date": "2027-01-01",
         "overdue": false
       },
@@ -181,8 +159,8 @@
         "overdue": false
       },
       {
-        "title": "책 수정",
-        "date": "2027-01-01T10:00:00.000-08:00",
+        "title": "원고완성",
+        "date": "2027-01-01T10:15:00.000-08:00",
         "overdue": false
       },
       {
@@ -196,18 +174,8 @@
         "overdue": false
       },
       {
-        "title": "촬영편집&업로드",
+        "title": "PPT",
         "date": "2027-01-01T16:30:00.000-08:00",
-        "overdue": false
-      },
-      {
-        "title": "시세트래킹",
-        "date": "2027-01-02",
-        "overdue": false
-      },
-      {
-        "title": "공급트래킹",
-        "date": "2027-01-02",
         "overdue": false
       },
       {
@@ -216,8 +184,23 @@
         "overdue": false
       },
       {
+        "title": "촬영편집&업로드",
+        "date": "2027-01-02T09:30:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "원씽복기",
         "date": "2027-01-02T13:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "릴스 5편 원고 한 번에 보기 (PPT 끝난 뒤)",
+        "date": "2027-01-02T14:00:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "릴스 5편 녹음 (영상 녹음에 이어서 한 번에)",
+        "date": "2027-01-02T15:00:00.000-08:00",
         "overdue": false
       },
       {
@@ -228,6 +211,11 @@
       {
         "title": "숏폼 업로드",
         "date": "2027-01-03T09:00:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "책 수정",
+        "date": "2027-01-03T11:15:00.000-08:00",
         "overdue": false
       },
       {
@@ -276,6 +264,11 @@
         "overdue": false
       },
       {
+        "title": "릴스 5편 보고 예약 허락하기",
+        "date": "2027-01-04T22:30:00.000+00:00",
+        "overdue": false
+      },
+      {
         "title": "주제선정&썸네일&제목",
         "date": "2027-01-05",
         "overdue": false
@@ -301,6 +294,11 @@
         "overdue": false
       },
       {
+        "title": "손님 투표 글 보고 허락하기",
+        "date": "2027-01-05T14:30:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "자료수집&도입부",
         "date": "2027-01-06",
         "overdue": false
@@ -323,6 +321,11 @@
       {
         "title": "원씽복기",
         "date": "2027-01-06T13:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "손님 투표 글 올리기 (유튜브 게시글, 허락 뒤)",
+        "date": "2027-01-06T19:00:00.000-08:00",
         "overdue": false
       },
       {
@@ -521,6 +524,46 @@
         "overdue": false
       },
       {
+        "title": "손님 투표·설문 답 보기",
+        "date": "2027-01-13T14:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "원고완성",
+        "date": "2027-01-14",
+        "overdue": false
+      },
+      {
+        "title": "주간계획 수정",
+        "date": "2027-01-14T08:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "P1~P3/목실감",
+        "date": "2027-01-14T08:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "체크남&링크, db기입",
+        "date": "2027-01-14T09:00:00.000+09:00",
+        "overdue": false
+      },
+      {
+        "title": "콘텐츠 관리시트",
+        "date": "2027-01-14T12:00:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "원씽복기",
+        "date": "2027-01-14T13:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "손님 세 분께 카톡으로 더 여쭤보기",
+        "date": "2027-01-14T19:00:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "비즈니스PT 또 나갔는지 보기",
         "date": "2027-01-17T14:30:00.000-08:00",
         "overdue": false
@@ -536,8 +579,23 @@
         "overdue": false
       },
       {
+        "title": "부가세 내기 (2026년 7~12월분, 한국 1/25(월)까지, 법인 통장. 금액은 세무사가 알려 줌, 어림 273만 원)",
+        "date": "2027-01-24T17:00:00.000-08:00",
+        "overdue": false
+      },
+      {
         "title": "홈페이지 주소(도메인) 연장하기",
         "date": "2027-01-25T14:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "정규강의 1기 소개, 손님 말로 고친 것 보기",
+        "date": "2027-01-26T14:30:00.000-08:00",
+        "overdue": false
+      },
+      {
+        "title": "설문에서 받은 손님 번호 지우기",
+        "date": "2027-01-31",
         "overdue": false
       },
       {
@@ -628,10 +686,16 @@
     ],
     "schedule": [
       {
-        "title": "세무사에게 법인 주식 지난달 거래내역·입출금 내역 보내기",
+        "title": "랜딩 점검",
         "time": "",
         "allDay": true,
         "done": false
+      },
+      {
+        "title": "동행임장 - 마감으로 변경",
+        "time": "",
+        "allDay": true,
+        "done": true
       },
       {
         "title": "P1~P3/목실감",
@@ -640,32 +704,14 @@
         "done": false
       },
       {
-        "title": "체크남&링크, db기입",
-        "time": "09:00",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "월간 복기 okr점검(+키플링)",
-        "time": "10:00",
+        "title": "레포트",
+        "time": "09:30",
         "allDay": false,
         "done": false
       },
       {
         "title": "원고완성",
-        "time": "10:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "주간계획 수정",
-        "time": "11:00",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "콘텐츠 관리시트",
-        "time": "12:00",
+        "time": "10:15",
         "allDay": false,
         "done": false
       },
@@ -676,20 +722,14 @@
         "done": false
       },
       {
-        "title": "1년차 메시지(잊지 않고 기억하고있다, 상담이후로 투자도 놓지않고 꾸준히 관심가지고 있는지 궁금하다. 혹시 궁금한점은 여기에 질문남기면, 간단하게라도 답변주겠다. 이런내용?)",
-        "time": "15:00",
+        "title": "유튜브 게시물: 댓글 이벤트 올리기 (궁금한 것 댓글로 받고 답하기, 하루만)",
+        "time": "14:45",
         "allDay": false,
         "done": false
       },
       {
         "title": "PPT",
         "time": "16:30",
-        "allDay": false,
-        "done": false
-      },
-      {
-        "title": "정규강의 틀잡기",
-        "time": "18:00",
         "allDay": false,
         "done": false
       }
@@ -720,14 +760,9 @@
     "identity": null,
     "weekly_stats": {
       "total": 28,
-      "done": 17,
-      "rate": "61%",
+      "done": 16,
+      "rate": "57%",
       "days": [
-        {
-          "date": "2026-12-25",
-          "done": 4,
-          "total": 4
-        },
         {
           "date": "2026-12-26",
           "done": 2,
@@ -750,11 +785,16 @@
         },
         {
           "date": "2026-12-30",
-          "done": 1,
+          "done": 3,
           "total": 4
         },
         {
           "date": "2026-12-31",
+          "done": 1,
+          "total": 4
+        },
+        {
+          "date": "2027-01-01",
           "done": 0,
           "total": 4
         }
@@ -762,8 +802,8 @@
     }
   },
   "sales": {
-    "month": "2026-12",
-    "month_label": "12월",
+    "month": "2027-01",
+    "month_label": "1월",
     "total_amount": 0,
     "total_count": 0,
     "weekly": []

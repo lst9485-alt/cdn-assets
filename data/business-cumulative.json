@@ -1,114 +1,114 @@
 {
-  "updated": "2026-12-31T06:01:03.077223+09:00",
+  "updated": "2027-01-01T06:00:57.159332+09:00",
   "source_updated": {
-    "funnel": "2026-12-31T06:00:59.935696+09:00",
-    "sales": "2026-12-31T06:00:57.982267+09:00"
+    "funnel": "2027-01-01T06:00:54.356130+09:00",
+    "sales": "2027-01-01T06:00:52.709405+09:00"
   },
   "summary": {
-    "total_weeks": 113,
+    "total_weeks": 114,
     "first_week": "2024-10-30",
-    "last_week": "2026-12-22",
+    "last_week": "2026-12-29",
     "last_week_end": ""
   },
   "windows": {
     "8": {
       "label": "최근 8주",
       "weeks": 8,
-      "week_start": "2026-11-03",
+      "week_start": "2026-11-10",
       "week_end": "",
       "totals": {
-        "revenue": 4290000,
-        "paid_customers": 4,
-        "landing_visits": 554,
-        "key_views": 20601,
-        "pulling_views": 71773,
-        "total_views": 92374
+        "revenue": 3840000,
+        "paid_customers": 3,
+        "landing_visits": 436,
+        "key_views": 16444,
+        "pulling_views": 77457,
+        "total_views": 93901
       },
       "avg_rates": {
-        "interest_rate": 27.32,
-        "link_click_rate": 3.55,
-        "convert_rate": 0.51
+        "interest_rate": 21.81,
+        "link_click_rate": 3.93,
+        "convert_rate": 0.43
       },
       "avg_per_week": {
-        "revenue": 536250,
-        "paid_customers": 0.5,
-        "landing_visits": 69.25,
-        "total_views": 11546.75
+        "revenue": 480000,
+        "paid_customers": 0.38,
+        "landing_visits": 54.5,
+        "total_views": 11737.62
       }
     },
     "12": {
       "label": "최근 12주",
       "weeks": 12,
-      "week_start": "2026-10-06",
+      "week_start": "2026-10-13",
       "week_end": "",
       "totals": {
-        "revenue": 12360500,
-        "paid_customers": 9,
-        "landing_visits": 1044,
-        "key_views": 41736,
-        "pulling_views": 145521,
-        "total_views": 187257
+        "revenue": 10360500,
+        "paid_customers": 5,
+        "landing_visits": 914,
+        "key_views": 38530,
+        "pulling_views": 134781,
+        "total_views": 173311
       },
       "avg_rates": {
-        "interest_rate": 29.14,
-        "link_click_rate": 3.21,
-        "convert_rate": 0.63
+        "interest_rate": 28.28,
+        "link_click_rate": 3.37,
+        "convert_rate": 0.44
       },
       "avg_per_week": {
-        "revenue": 1030042,
-        "paid_customers": 0.75,
-        "landing_visits": 87.0,
-        "total_views": 15604.75
+        "revenue": 863375,
+        "paid_customers": 0.42,
+        "landing_visits": 76.17,
+        "total_views": 14442.58
       }
     },
     "26": {
       "label": "최근 26주",
       "weeks": 26,
-      "week_start": "2026-06-30",
+      "week_start": "2026-07-07",
       "week_end": "",
       "totals": {
-        "revenue": 30560500,
-        "paid_customers": 44,
-        "landing_visits": 3488,
-        "key_views": 150969,
-        "pulling_views": 502125,
-        "total_views": 653094
+        "revenue": 30160500,
+        "paid_customers": 43,
+        "landing_visits": 3438,
+        "key_views": 150440,
+        "pulling_views": 497842,
+        "total_views": 648282
       },
       "avg_rates": {
-        "interest_rate": 27.91,
-        "link_click_rate": 3.46,
-        "convert_rate": 1.02
+        "interest_rate": 27.84,
+        "link_click_rate": 3.41,
+        "convert_rate": 0.98
       },
       "avg_per_week": {
-        "revenue": 1175404,
-        "paid_customers": 1.69,
-        "landing_visits": 134.15,
-        "total_views": 25119.0
+        "revenue": 1160019,
+        "paid_customers": 1.65,
+        "landing_visits": 132.23,
+        "total_views": 24933.92
       }
     },
     "all": {
       "label": "전체",
-      "weeks": 113,
+      "weeks": 114,
       "week_start": "2024-10-30",
       "week_end": "",
       "totals": {
         "revenue": 67610500,
         "paid_customers": 171,
-        "landing_visits": 9407,
-        "key_views": 246701,
-        "pulling_views": 1727269,
-        "total_views": 1973970
+        "landing_visits": 9452,
+        "key_views": 247401,
+        "pulling_views": 1742954,
+        "total_views": 1990355
       },
       "avg_rates": {
-        "interest_rate": 18.32,
-        "link_click_rate": 27.01,
-        "convert_rate": 2.19
+        "interest_rate": 18.19,
+        "link_click_rate": 26.83,
+        "convert_rate": 2.17
       },
       "avg_per_week": {
-        "revenue": 598323,
-        "paid_customers": 1.51,
-        "landing_visits": 83.25,
-        "total_views": 17468.76
+        "revenue": 593075,
+        "paid_customers": 1.5,
+        "landing_visits": 82.91,
+        "total_views": 17459.25
       }
     }
   },
@@ -2019,6 +2019,23 @@
     },
     {
       "week_start": "2026-12-22",
+      "week_end": "2026-12-28",
+      "revenue": 0,
+      "sales_revenue": 0,
+      "paid_customers": 0,
+      "sales_customers": 0,
+      "landing_visits": 45,
+      "key_views": 700,
+      "pulling_views": 15685,
+      "total_views": 16385,
+      "interest_rate": 4.46,
+      "link_click_rate": 6.43,
+      "convert_rate": 0.0,
+      "shorts_views": 9003,
+      "subscriber_increase": 144
+    },
+    {
+      "week_start": "2026-12-29",
       "week_end": "",
       "revenue": 0,
       "sales_revenue": 0,

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T06:00:40.506792+09:00",
+  "updated": "2027-01-01T06:00:36.330437+09:00",
   "projects": [
+    {
+      "name": "책 다시 쓰기",
+      "type": "file",
+      "app": null,
+      "modified": "2027-01-01",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "270110 원고",
+      "type": "file",
+      "app": null,
+      "modified": "2026-12-31",
+      "status": null,
+      "next": null
+    },
     {
       "name": "270124 원고",
       "type": "file",
@@ -18,25 +34,9 @@
       "next": null
     },
     {
-      "name": "270110 원고",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-31",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "쇼츠·릴스 만들기",
+      "name": "인스타키우기",
       "type": "file",
       "app": "youtube/ai-reels",
-      "modified": "2026-12-31",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "손님 인터뷰",
-      "type": "file",
-      "app": null,
       "modified": "2026-12-31",
       "status": null,
       "next": null
@@ -50,7 +50,7 @@
       "next": null
     },
     {
-      "name": "결제 안 한 사람 결제하게 만들기",
+      "name": "홈페이지 새로 꾸미기",
       "type": "file",
       "app": null,
       "modified": "2026-12-31",
@@ -58,7 +58,15 @@
       "next": null
     },
     {
-      "name": "책 다시 쓰기",
+      "name": "손님 인터뷰",
+      "type": "file",
+      "app": null,
+      "modified": "2026-12-31",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "결제 안 한 사람 결제하게 만들기",
       "type": "file",
       "app": null,
       "modified": "2026-12-31",

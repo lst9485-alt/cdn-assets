@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T06:00:57.982267+09:00",
+  "updated": "2027-01-01T06:00:52.709405+09:00",
   "summary": {
-    "current_month": 500000,
-    "current_month_label": "2026-12",
-    "last_month": 1950000,
-    "last_month_label": "2026-11",
-    "change_pct": "-74.4%",
+    "current_month": 0,
+    "current_month_label": "2027-01",
+    "last_month": 500000,
+    "last_month_label": "2026-12",
+    "change_pct": "-100.0%",
     "total_customers": 178
   },
   "monthly": [
@@ -116,11 +116,6 @@
     }
   ],
   "weekly": [
-    {
-      "week_start": "2026-06-30",
-      "revenue": 400000,
-      "customers": 1
-    },
     {
       "week_start": "2026-07-07",
       "revenue": 400000,
@@ -243,6 +238,11 @@
     },
     {
       "week_start": "2026-12-22",
+      "revenue": 0,
+      "customers": 0
+    },
+    {
+      "week_start": "2026-12-29",
       "revenue": 0,
       "customers": 0
     }
@@ -810,6 +810,11 @@
     },
     {
       "week_start": "2026-12-22",
+      "revenue": 0,
+      "customers": 0
+    },
+    {
+      "week_start": "2026-12-29",
       "revenue": 0,
       "customers": 0
     }
