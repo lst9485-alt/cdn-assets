@@ -1,48 +1,48 @@
 {
-  "updated": "2027-01-01T06:00:57+09:00",
+  "updated": "2027-01-02T06:01:08+09:00",
   "start": "2026-10-08",
-  "visitors": 915,
+  "visitors": 918,
   "sections": [
     {
       "key": "hero",
       "label": "첫 화면",
-      "users": 775,
+      "users": 776,
       "seconds": 37
     },
     {
       "key": "best-reviews",
       "label": "베스트 후기",
-      "users": 658,
+      "users": 659,
       "seconds": 29
     },
     {
       "key": "story-hook",
       "label": "문제 인식(분당·일산)",
-      "users": 571,
+      "users": 572,
       "seconds": 79
     },
     {
       "key": "curriculum",
       "label": "코칭 내용",
-      "users": 444,
-      "seconds": 37
+      "users": 445,
+      "seconds": 38
     },
     {
       "key": "reviews-trusted",
       "label": "실제 후기",
-      "users": 378,
-      "seconds": 6
+      "users": 379,
+      "seconds": 7
     },
     {
       "key": "consultant",
       "label": "내 소개·실적",
-      "users": 388,
+      "users": 389,
       "seconds": 56
     },
     {
       "key": "reviews",
       "label": "후기 모음",
-      "users": 375,
+      "users": 376,
       "seconds": 14
     },
     {

@@ -1,6 +1,38 @@
 {
-  "updated": "2027-01-01T06:00:36.330437+09:00",
+  "updated": "2027-01-02T06:00:47.444346+09:00",
   "projects": [
+    {
+      "name": "270124 투자 초보가 '뭘 살지' 고르는 가장 쉬운 방법",
+      "type": "file",
+      "app": null,
+      "modified": "2027-01-02",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "270117 장기투자로 돈 버는 가장 기본적인 방법",
+      "type": "file",
+      "app": null,
+      "modified": "2027-01-02",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "270110 가장 기본적인 '잃지 않는' 투자 방법",
+      "type": "file",
+      "app": null,
+      "modified": "2027-01-02",
+      "status": null,
+      "next": null
+    },
+    {
+      "name": "새 상품 찾기",
+      "type": "file",
+      "app": null,
+      "modified": "2027-01-01",
+      "status": null,
+      "next": null
+    },
     {
       "name": "책 다시 쓰기",
       "type": "file",
@@ -10,41 +42,9 @@
       "next": null
     },
     {
-      "name": "270110 원고",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-31",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "270124 원고",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-31",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "270117 원고",
-      "type": "file",
-      "app": null,
-      "modified": "2026-12-31",
-      "status": null,
-      "next": null
-    },
-    {
       "name": "인스타키우기",
       "type": "file",
       "app": "youtube/ai-reels",
-      "modified": "2026-12-31",
-      "status": null,
-      "next": null
-    },
-    {
-      "name": "새 상품 찾기",
-      "type": "file",
-      "app": null,
       "modified": "2026-12-31",
       "status": null,
       "next": null
